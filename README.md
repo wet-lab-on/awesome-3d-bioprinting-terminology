@@ -1,3 +1,6 @@
+## Open-Source Analysis Tool
+We provide a free Python script (`bio_pore_analyzer.py`) in this repository to automatically categorize your raw scaffold data into Parvo, Medio, and Magno distributions and generate publication-ready figures.
+
 # 3D Bioprinting Pore Nomenclature & Standards
 
 A centralized, open-access reference repository dedicated to standardizing pore terminology, sizing classifications, and structural ontologies within the field of 3D bioprinting and hydrogel biofabrication.
